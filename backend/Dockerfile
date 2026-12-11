@@ -2,7 +2,7 @@
 # Image backend FastAPI (read-only API). Build context = root repo, karena API membaca agents/registry.json:
 #   docker build -f backend/Dockerfile -t clau-backend .
 # Base image dipin ke digest (sama seperti Actions dipin ke SHA); Dependabot memperbaruinya.
-FROM python:3.12-slim-bookworm@sha256:34386ef0cb081344d7ec1c103ba398e6e9f64e9ab3a1509accc92a4e24a07258
+FROM python:3.13-slim-bookworm@sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
